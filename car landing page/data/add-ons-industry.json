@@ -1,0 +1,467 @@
+{
+  "safety_packages": [
+    {
+      "id": "safety_basic",
+      "name": "Safety Essentials",
+      "price": 5000,
+      "features": [
+        "Airbag System (6 units)",
+        "ABS with EBD",
+        "Stability Control",
+        "ISOFIX Child Seat Anchors"
+      ]
+    },
+    {
+      "id": "safety_advanced",
+      "name": "Safety Plus",
+      "price": 12000,
+      "features": [
+        "All from Essentials",
+        "360° Camera System",
+        "Blind Spot Detection",
+        "Automatic Emergency Braking",
+        "Adaptive Cruise Control",
+        "Lane Keeping Assist"
+      ]
+    },
+    {
+      "id": "safety_ultimate",
+      "name": "Safety Maxima",
+      "price": 18000,
+      "features": [
+        "All from Plus",
+        "Surround View Camera",
+        "Traffic Sign Recognition",
+        "Collision Avoidance",
+        "Pedestrian Detection",
+        "Driver Attention Monitor"
+      ]
+    }
+  ],
+
+  "comfort_packages": [
+    {
+      "id": "comfort_basic",
+      "name": "Comfort Base",
+      "price": 6000,
+      "features": [
+        "Power Windows",
+        "Power Steering",
+        "Electric Mirrors",
+        "Power Locks"
+      ]
+    },
+    {
+      "id": "comfort_premium",
+      "name": "Comfort Premium",
+      "price": 15000,
+      "features": [
+        "All from Base",
+        "Heated Seats (Driver & Passenger)",
+        "Climate Control",
+        "Power Sunroof",
+        "Ambient Lighting",
+        "Premium Carpet"
+      ]
+    },
+    {
+      "id": "comfort_luxury",
+      "name": "Comfort Luxury",
+      "price": 25000,
+      "features": [
+        "All from Premium",
+        "Massage Seats",
+        "Air Suspension",
+        "Panoramic Sunroof",
+        "Ventilated Seats",
+        "Memory Seats",
+        "Heated Steering Wheel",
+        "Gesture Control"
+      ]
+    }
+  ],
+
+  "technology_packages": [
+    {
+      "id": "tech_basic",
+      "name": "Tech Starter",
+      "price": 8000,
+      "features": [
+        "Touchscreen Infotainment (8\")",
+        "Bluetooth Connectivity",
+        "Backup Camera",
+        "Steering Wheel Controls",
+        "Apple CarPlay & Android Auto"
+      ]
+    },
+    {
+      "id": "tech_advanced",
+      "name": "Tech Pro",
+      "price": 16000,
+      "features": [
+        "All from Starter",
+        "Larger Touchscreen (10.2\")",
+        "Wireless Charging",
+        "Wireless Connectivity",
+        "Premium Audio System",
+        "Navigation System",
+        "Voice Control",
+        "OTA Updates"
+      ]
+    },
+    {
+      "id": "tech_ultimate",
+      "name": "Tech Ultra",
+      "price": 28000,
+      "features": [
+        "All from Pro",
+        "12.3\" Digital Cluster",
+        "Head-Up Display",
+        "AI Assistant",
+        "Gesture Control",
+        "Cloud Connectivity",
+        "Connected Services",
+        "In-Car WiFi",
+        "Smart Climate Control"
+      ]
+    }
+  ],
+
+  "performance_packages": [
+    {
+      "id": "perf_sport",
+      "name": "Sport Edition",
+      "price": 15000,
+      "features": [
+        "Sport Suspension Tuning",
+        "Sport Exhaust System",
+        "Sport Bumpers",
+        "Performance Tires",
+        "Sport Steering"
+      ]
+    },
+    {
+      "id": "perf_performance",
+      "name": "Performance Upgrade",
+      "price": 25000,
+      "features": [
+        "All from Sport",
+        "Lowered Suspension (-30mm)",
+        "Upgraded Brakes (Larger Rotors)",
+        "Performance Tuning (+20HP)",
+        "Limited Slip Differential",
+        "Launch Control",
+        "Track Mode"
+      ]
+    },
+    {
+      "id": "perf_extreme",
+      "name": "Extreme Performance",
+      "price": 40000,
+      "features": [
+        "All from Performance",
+        "Racing Suspension",
+        "Carbon Ceramic Brakes",
+        "Advanced Performance Tuning (+50HP)",
+        "Aerodynamic Kit",
+        "Racing Tires (Track Spec)",
+        "Active Aerodynamics",
+        "Telemetry System",
+        "Dedicated Track Mode"
+      ]
+    }
+  ],
+
+  "interior_packages": [
+    {
+      "id": "interior_base",
+      "name": "Standard Interior",
+      "price": 0,
+      "features": [
+        "Fabric Seats",
+        "Standard Trim",
+        "Basic Upholstery",
+        "Standard Floor Mats"
+      ]
+    },
+    {
+      "id": "interior_premium",
+      "name": "Premium Interior",
+      "price": 7000,
+      "features": [
+        "Leather Seats",
+        "Leather Steering Wheel",
+        "Leather Trim",
+        "Perforated Leather",
+        "Premium Floor Mats",
+        "Contrast Stitching"
+      ]
+    },
+    {
+      "id": "interior_luxury",
+      "name": "Luxury Interior",
+      "price": 15000,
+      "features": [
+        "Full Nappa Leather",
+        "Alcantara Steering Wheel",
+        "Wood/Aluminum Trim",
+        "Premium Ambient Lighting",
+        "Heated Door Handles",
+        "Crystal Inlays",
+        "Custom Stitching",
+        "Premium Carpet"
+      ]
+    }
+  ],
+
+  "exterior_packages": [
+    {
+      "id": "exterior_base",
+      "name": "Standard Exterior",
+      "price": 0,
+      "features": [
+        "Standard Bumpers",
+        "OEM Grille",
+        "Standard Door Handles",
+        "Manual Mirrors"
+      ]
+    },
+    {
+      "id": "exterior_sport",
+      "name": "Sport Exterior",
+      "price": 5000,
+      "features": [
+        "Sport Bumpers",
+        "Diffuser",
+        "Roof Spoiler",
+        "Side Skirts",
+        "Chrome Accents"
+      ]
+    },
+    {
+      "id": "exterior_luxury",
+      "name": "Luxury Exterior",
+      "price": 10000,
+      "features": [
+        "Luxury Bumpers",
+        "Premium Grille",
+        "LED Light Package",
+        "Panoramic Glass Roof",
+        "Flush Door Handles",
+        "Power Mirrors with Memory",
+        "Automatic Door Handles"
+      ]
+    }
+  ],
+
+  "maintenance_packages": [
+    {
+      "id": "maint_basic",
+      "name": "Basic Maintenance",
+      "price": 0,
+      "coverage_years": 3,
+      "coverage_km": 100000,
+      "features": [
+        "3 Free Services",
+        "Parts & Labor Covered",
+        "24/7 Roadside Assistance",
+        "Basic Warranty"
+      ]
+    },
+    {
+      "id": "maint_extended",
+      "name": "Extended Maintenance",
+      "price": 8000,
+      "coverage_years": 5,
+      "coverage_km": 150000,
+      "features": [
+        "All from Basic",
+        "5 Free Services",
+        "Wear & Tear Coverage",
+        "Free Consumables",
+        "Priority Service",
+        "Loaner Vehicle"
+      ]
+    },
+    {
+      "id": "maint_premium",
+      "name": "Premium Maintenance",
+      "price": 15000,
+      "coverage_years": 7,
+      "coverage_km": 200000,
+      "features": [
+        "All from Extended",
+        "Unlimited Services",
+        "Zero Deductible",
+        "Free Tire Replacement",
+        "27/7 Support",
+        "Pickup & Drop Service",
+        "Free Minor Repairs"
+      ]
+    }
+  ],
+
+  "paint_options": [
+    {
+      "id": "paint_standard",
+      "name": "Standard Paint",
+      "category": "solid",
+      "price": 0
+    },
+    {
+      "id": "paint_metallic",
+      "name": "Metallic Paint",
+      "category": "metallic",
+      "price": 2000,
+      "options": ["Silver", "Gray", "Blue", "Green", "Bronze"]
+    },
+    {
+      "id": "paint_pearl",
+      "name": "Pearl Paint",
+      "category": "pearl",
+      "price": 3000,
+      "options": ["White Pearl", "Black Pearl", "Gray Pearl"]
+    },
+    {
+      "id": "paint_matte",
+      "name": "Matte Paint",
+      "category": "matte",
+      "price": 4000,
+      "options": ["Matte Black", "Matte Gray", "Matte Blue"]
+    },
+    {
+      "id": "paint_special",
+      "name": "Special Edition",
+      "category": "special",
+      "price": 5000,
+      "options": [
+        "Candy Red",
+        "Electric Blue",
+        "Rose Gold",
+        "Chameleon Purple",
+        "Aurora Green"
+      ]
+    }
+  ],
+
+  "wheel_options": [
+    {
+      "id": "wheel_standard",
+      "name": "Standard Wheels",
+      "size": "18 inch",
+      "price": 0,
+      "tire_brand": "Michelin",
+      "tire_size": "225/45R18"
+    },
+    {
+      "id": "wheel_sport",
+      "name": "Sport Alloys",
+      "size": "19 inch",
+      "price": 4000,
+      "tire_brand": "Pirelli",
+      "tire_size": "225/40R19"
+    },
+    {
+      "id": "wheel_premium",
+      "name": "Premium Forged",
+      "size": "20 inch",
+      "price": 8000,
+      "tire_brand": "Continental",
+      "tire_size": "225/35R20"
+    },
+    {
+      "id": "wheel_exclusive",
+      "name": "Exclusive Design",
+      "size": "21 inch",
+      "price": 12000,
+      "tire_brand": "Bridgestone",
+      "tire_size": "225/35R21"
+    },
+    {
+      "id": "wheel_ultimate",
+      "name": "Ultimate Bespoke",
+      "size": "22 inch",
+      "price": 16000,
+      "tire_brand": "Goodyear",
+      "tire_size": "225/30R22"
+    }
+  ],
+
+  "connectivity_options": [
+    {
+      "id": "conn_standard",
+      "name": "Standard Connectivity",
+      "price": 0,
+      "features": [
+        "Bluetooth 4.2",
+        "USB Type-A",
+        "Aux Input"
+      ]
+    },
+    {
+      "id": "conn_premium",
+      "name": "Premium Connectivity",
+      "price": 3000,
+      "features": [
+        "Bluetooth 5.0",
+        "USB Type-C",
+        "Wireless Charging",
+        "NFC",
+        "WiFi Hotspot"
+      ]
+    },
+    {
+      "id": "conn_advanced",
+      "name": "Advanced Connectivity",
+      "price": 6000,
+      "features": [
+        "All from Premium",
+        "5G Ready",
+        "Multiple USB Ports",
+        "Dedicated WiFi",
+        "Cloud Sync",
+        "Remote Start",
+        "Connected Door Locks"
+      ]
+    }
+  ],
+
+  "climate_control": [
+    {
+      "id": "climate_manual",
+      "name": "Manual Climate Control",
+      "price": 0,
+      "zones": 1
+    },
+    {
+      "id": "climate_auto",
+      "name": "Automatic Climate Control",
+      "price": 2000,
+      "zones": 2
+    },
+    {
+      "id": "climate_triple",
+      "name": "Triple Zone Climate",
+      "price": 4000,
+      "zones": 3,
+      "features": [
+        "Individual Temperature Control",
+        "Humidity Sensor",
+        "Air Quality Monitor",
+        "Allergen Filter"
+      ]
+    },
+    {
+      "id": "climate_quad",
+      "name": "Quad Zone Climate",
+      "price": 6000,
+      "zones": 4,
+      "features": [
+        "All from Triple",
+        "Rear Seat Control",
+        "Predictive Climate",
+        "AI Learning"
+      ]
+    }
+  ]
+}

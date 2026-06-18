@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Vehicles Section Background -->
+  <defs>
+    <linearGradient id="vehiclesBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e27;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1a2847;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f1527;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1920" height="1080" fill="url(#vehiclesBg)"/>
+  
+  <!-- Vertical light rays -->
+  <line x1="300" y1="0" x2="300" y2="1080" stroke="#00d4ff" stroke-width="1" opacity="0.15"/>
+  <line x1="600" y1="0" x2="600" y2="1080" stroke="#00d4ff" stroke-width="1" opacity="0.1"/>
+  <line x1="900" y1="0" x2="900" y2="1080" stroke="#00d4ff" stroke-width="1.5" opacity="0.2"/>
+  <line x1="1200" y1="0" x2="1200" y2="1080" stroke="#00d4ff" stroke-width="1" opacity="0.1"/>
+  <line x1="1500" y1="0" x2="1500" y2="1080" stroke="#00d4ff" stroke-width="1" opacity="0.15"/>
+  <line x1="1800" y1="0" x2="1800" y2="1080" stroke="#00d4ff" stroke-width="1" opacity="0.1"/>
+  
+  <!-- Central focus -->
+  <circle cx="960" cy="540" r="500" fill="none" stroke="#00d4ff" stroke-width="1.5" opacity="0.25"/>
+  
+  <!-- Bottom glow -->
+  <ellipse cx="960" cy="1000" rx="800" ry="200" fill="#00d4ff" opacity="0.05"/>
+</svg>

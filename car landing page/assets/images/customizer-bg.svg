@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Customizer Section Background (Colorful) -->
+  <defs>
+    <linearGradient id="customizerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0e27;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a1847;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0e27;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="customizerGlow" cx="40%" cy="40%" r="70%">
+      <stop offset="0%" style="stop-color:#ff00ff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:0.05" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="1920" height="1080" fill="url(#customizerBg)"/>
+  <rect width="1920" height="1080" fill="url(#customizerGlow)"/>
+  
+  <!-- Geometric shapes -->
+  <polygon points="960,100 1400,400 1100,900 400,900 100,400" fill="none" stroke="#00d4ff" stroke-width="2" opacity="0.15"/>
+  
+  <!-- Color accents -->
+  <circle cx="300" cy="200" r="120" fill="none" stroke="#ff0050" stroke-width="1.5" opacity="0.2"/>
+  <circle cx="1620" cy="880" r="150" fill="none" stroke="#ffcc00" stroke-width="1.5" opacity="0.2"/>
+  <circle cx="960" cy="540" r="200" fill="none" stroke="#00d4ff" stroke-width="1" opacity="0.15"/>
+</svg>
